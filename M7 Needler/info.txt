@@ -1,0 +1,4 @@
+thumbnail.jpg
+Weapons
+Textures
+Balance
